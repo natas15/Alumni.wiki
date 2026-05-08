@@ -10,4 +10,4 @@
 | Erik | ziek | user stories en backlog aanpassen | niks | hulp vragen teamgenoten | 
 | Halit | gewerkt aan huisstyle | user stories helpen afmaken + MOSCOW | niks | hulp vragen teamgenoten | 
 | Faisal | niks | uitvogelen events functie | niks | google of hulp vragen teamgenoten |
-| Natas | gewerkt aan wireframe | ziek/aan inlog systeem werken thuis | niks | hulp vragen teamgenoten of google | 
+| Natas | gewerkt aan wireframe | aan inlog systeem werken vanuit thuis | niks | hulp vragen teamgenoten of google | 
