@@ -4,10 +4,10 @@
 
 | Datum:   | 08/05/2026   | Tijd | 11:00  |       |
 | -------- | ----------- | ------ | ----- | ----- |
-| **Scrummaster**   |        |       | 
+| **Scrummaster**   |  Halit      |       | 
 | **Product Owner** | Frank Beekman         |       |
 | **Naam** | **Wat heb ik gisteren/vorige week gedaan?** |  **Wat ga ik vandaag doen?** | **Welke obstakels houden mij tegen?** | **Afspraken om obstakels weg te nemen** |
-| Erik Beelen | ziek | user stories en backlog aanpassen | niks | hulp vragen teamgenoten | 
+| Erik | ziek | user stories en backlog aanpassen | niks | hulp vragen teamgenoten | 
 | Halit | gewerkt aan huisstyle | user stories helpen afmaken | niks | hulp vragen teamgenoten | 
 | Faisal | niks | uitvogelen events functie | niks | google of hulp vragen teamgenoten |
 | Natas | gewerkt aan wireframe | ziek/aan inlog systeem werken thuis | niks | hulp vragen teamgenoten of google | 
