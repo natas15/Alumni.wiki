@@ -23,6 +23,6 @@
 | Halit |  | | niks | hulp vragen teamgenoten | 
 | Faisal | niks |  | niks | google of hulp vragen teamgenoten |
 | Natas |  | | niks | hulp vragen teamgenoten of google | 
-| Julen | | | | | 
+| Julen |  | Frontend | | | 
 | Unax | | | | |
 
